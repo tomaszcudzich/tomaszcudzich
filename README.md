@@ -11,6 +11,7 @@ bezpieczeństwo, testy, wdrożenie i utrzymanie.
 
 ### Co tu zobaczysz
 
+- **[job-radar](https://github.com/tomaszcudzich/job-radar)**: narzędzie w Pythonie, które codziennie zbiera oferty pracy z kilku portali, ocenia je regułami i uczy się z tych, które odrzucam
 - **[portfolio](https://github.com/tomaszcudzich/portfolio)**: dwa działające dema z kodem i opisy wdrożeń ze zrzutami ekranu
 - **[cudzich-dev](https://github.com/tomaszcudzich/cudzich-dev)**: kod strony vlcode.pl (Next.js, eksport statyczny, Cloudflare Workers)
 
@@ -18,7 +19,7 @@ Kod systemów klientów jest prywatny, bo pracuje na ich danych.
 
 ### Stack moich projektów
 
-Next.js · React · TypeScript · Tailwind CSS · PostgreSQL · Prisma · Supabase · Neon · Cloudflare Workers · PWA · Python
+Next.js · React · TypeScript · Tailwind CSS · PostgreSQL · Prisma · Supabase · Neon · Cloudflare Workers · PWA · Python · SQLite
 
 ### Kontakt
 
