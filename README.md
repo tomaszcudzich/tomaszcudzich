@@ -4,7 +4,7 @@ Buduję aplikacje webowe dla firm pod marką **VL Code** · [vlcode.pl](https://
 
 Do IT przyszedłem z biznesu: 8 lat w sprzedaży B2B, administracji i nadzorze nad flotą pojazdów.
 Od maja 2026 wdrożyłem produkcyjnie cztery systemy, m.in. ewidencję opon i dane techniczne
-offline dla floty 120 pojazdów oraz system obsługi zawodów sportowych z 11 rolami użytkowników.
+offline dla floty 120 pojazdów oraz system obsługi zawodów sportowych z 14 rolami użytkowników.
 
 **Kod generuję z Claude Code.** Moja część to rozmowa z klientem i wymagania, model danych,
 bezpieczeństwo, testy, wdrożenie i utrzymanie.
